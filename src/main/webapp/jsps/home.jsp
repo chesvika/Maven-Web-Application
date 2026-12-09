@@ -11,7 +11,7 @@
 <body>
 <h1 align="center">Welcome to HNC INC</h1>
 <h1 align="center">Phone Number: +91 7899725233</h1>
-<h1 align="center">HNC Inc is a very good in providing IT services and development of products</h1>
+<h1 align="center">HNC Inc is a very good in providing it services and development of products</h1>
 
 <h1 align="center">CEO is Chesvika H M</h1>
 
