@@ -9,7 +9,7 @@
 </head>
 </head>
 <body>
-<h1 align="center">Welcome to HNC INC enterpeices</h1>
+<h1 align="center">Welcome to HNC INC enterpeice</h1>
 <h1 align="center">Phone Number: +91 7899725233</h1>
 <h1 align="center">HNC Inc is a very good in providing Tech and development of products</h1>
 
