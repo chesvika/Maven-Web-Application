@@ -21,8 +21,8 @@
 		<spring.version>5.1.2.RELEASE</spring.version>
 		<junit.version>4.11</junit.version>
 		<log4j.version>1.2.17</log4j.version>
-		<sonar.host.url>http://54.236.202.2:9000/</sonar.host.url>
-		<sonar.login>squ_eae004f3f19b94758dbda96a1114455d21f6fcaa</sonar.login> 
+		<sonar.host.url>http://98.81.239.11:9000/</sonar.host.url>
+		<sonar.login>squ_8dfc6c1bf2825f456506ec5ac55398aba54372b4</sonar.login> 
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
@@ -97,13 +97,13 @@
 	    <repository>
 	      <id>HNC_Inc</id>
 	      <name>Mithun Technologies Releases Nexus Repository</name>
-	      <url>http://54.86.146.147:8081/HNC_Inc/repository/HDFC-Release/</url>
+	      <url>http://34.224.7.139:8081/HNC_Inc/repository/HDFC-Release/</url>
 	    </repository>
 	    
 	    <snapshotRepository>
 	      <id>HNC_Inc</id>
 	      <name>Mithun Technologies Snapshot Nexus Repository </name>
-	      <url>http://54.86.146.147:8081/HNC_Inc/repository/HDFC-snapshot/</url>
+	      <url>http://34.224.7.139:8081/HNC_Inc/repository/HDFC-snapshot/</url>
 	    </snapshotRepository>
 	    
 	</distributionManagement>
