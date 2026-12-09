@@ -38,21 +38,21 @@ out.println("Server Host Name :: "+inetAddress.getHostName());
 		<img src="images/mithunlogo.jpg" alt="" width="100">
 	</span>
 	<span style="font-weight: bold;">
-		Mithun Technologies, 
+		HNC Inc, 
 		Marathahalli,
 		Bengaluru,
-		+91 9980923216 and 
-		Devopstrainingblr@Gmail.com
+		+91 9951470545 and 
+		hnc-inc-support@Gmail.com
 		<br>
-		<a href="mailto:Devopstrainingblr@Gmail.com">Mail to Mithun Technologies</a>
+		<a href="mailto:hnc-inc-support@Gmail.com">Mail to HNC Inc</a>
 	</span>
 </div>
 <hr>
 	<p> Service : <a href="services/employee/getEmployeeDetails">Get Employee Details </p>
 <hr>
 <hr>
-<p align=center>Mithun Technologies - Consultant, Training and Development Center.</p>
-<p align=center><small>Copyrights 2025 by <a href="http://mithuntechnologies.com/">Mithun Technologies,Bengaluru</a> </small></p>
+<p align=center>HNC Inc</p>
+<p align=center><small>Copyrights 2026 by <a href="HNC Inc">HNC Inc Bengaluru</a> </small></p>
 
 </body>
 </html>
