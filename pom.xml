@@ -97,13 +97,13 @@
 	    <repository>
 	      <id>HNC_Inc</id>
 	      <name>Mithun Technologies Releases Nexus Repository</name>
-	      <url>http://54.210.178.31:8081/HNC_Inc/repository/HDFC-Release/</url>
+	      <url>http://100.56.225.140:8081/HNC_Inc/repository/HDFC-Release/</url>
 	    </repository>
 	    
 	    <snapshotRepository>
 	      <id>HNC_Inc</id>
 	      <name>Mithun Technologies Snapshot Nexus Repository </name>
-	      <url>http://54.210.178.31:8081/HNC_Inc/repository/HDFC-snapshot/</url>
+	      <url>http://100.56.225.140:8081/HNC_Inc/repository/HDFC-snapshot/</url>
 	    </snapshotRepository>
 	    
 	</distributionManagement>
