@@ -1,0 +1,20 @@
+node{
+def mavenHome = tool name: "maven3.10.2"
+stage('checkoutcode') {
+git branch: 'Development', credentialsId: '84dc5ae4-474a-423c-bbe9-db1ae1906bf3', url: 'https://github.com/chesvika/Maven-Web-Application.git'
+}
+stage('build') {
+sh "${mavenHome}/bin/mvn clean package"
+}
+stage('GenarateSonarQubeReport') {
+sh "${mavenHome}/bin/mvn clean sonar:sonar"
+}
+stage('uploadArtifacttoNEXUS'){
+sh "${mavenHome}/bin/mvn clean deploy"
+}
+stage('DeployApptoTomcat'){
+sshagent(credentials: ['ccf28bf9-381a-4c05-bf23-e853940d2dc6'], executable: '') {
+sh "scp -o StrictHostKeyChecking=no /var/lib/jenkins/workspace/Web-App/target/maven-web-application.war ec2-user@172.31.28.1:/opt/apache-tomcat-9.0.125/webapps"   
+} 
+}
+}//node closing
